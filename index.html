@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#050508">
+    <meta name="description" content="Микулик Евгений — Frontend Developer и Web Designer из Кобрина, Беларусь. 4+ года опыта в pixel-perfect верстке, современных анимациях и UI/UX дизайне.">
+    <meta name="keywords" content="frontend developer, веб-разработчик, верстальщик, адаптивная верстка, HTML CSS, Figma, Кобрин, Беларусь">
+    <meta name="author" content="Микулик Евгений Андреевич">
+
+    <!-- Open Graph для соцсетей -->
+    <meta property="og:title" content="Микулик Евгений — Frontend Developer & Designer">
+    <meta property="og:description" content="Создаю современные веб-интерфейсы с pixel-perfect версткой. Специализация: HTML5/CSS3, адаптивный дизайн, Figma.">
+    <meta property="og:type" content="website">
+
+    <title>Микулик Евгений — Frontend Developer</title>
+
+    <!-- Подключение шрифтов -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Основные стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" role="navigation" aria-label="Главная навигация">
+        <div class="nav-container">
+            <!-- Текстовый логотип EM в цвете сайта -->
+            <a href="#home" class="logo" aria-label="На главную">
+                <span class="logo-text">EM.</span>
+            </a>
+
+            <!-- Кнопка мобильного меню -->
+            <button class="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Ссылки навигации -->
+            <div class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link">Главная</a>
+                <a href="#about" class="nav-link">Обо мне</a>
+                <a href="#skills" class="nav-link">Навыки</a>
+                <a href="#services" class="nav-link">Услуги</a>
+                <a href="#contact" class="nav-link">Контакты</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Главный экран (Hero) -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Бейдж доступности -->
+                <div class="hero-badge" data-animate="up">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    Доступен для проектов
+                </div>
+
+                <!-- Заголовок с именем -->
+                <h1 class="hero-title" data-animate="up">
+                    <span class="line">Микулик</span>
+                    <span class="line gradient-text">Евгений</span>
+                </h1>
+
+                <!-- Подзаголовок с специализацией -->
+                <p class="hero-subtitle" data-animate="up">
+                    Frontend Developer • Веб-дизайнер • Верстальщик
+                </p>
+
+                <!-- Теги с информацией -->
+                <div class="hero-info" data-animate="up">
+                    <div class="info-tag">21 год</div>
+                    <div class="info-tag">Кобрин, Беларусь</div>
+                    <div class="info-tag highlight">4+ года опыта</div>
+                </div>
+
+                <!-- Описание -->
+                <p class="hero-desc" data-animate="up">
+                    Создаю современные веб-интерфейсы с pixel-perfect версткой.
+                    Специализация на адаптивном дизайне, HTML/CSS верстке и веб-дизайне.
+                </p>
+
+                <!-- Кнопка призыва к действию -->
+                <a href="#contact" class="hero-cta" data-animate="up" aria-label="Перейти к контактам">
+                    <span>Обсудить проект</span>
+                    <img src="icons/arrow-down.svg" alt="" class="cta-arrow" aria-hidden="true">
+                </a>
+            </div>
+
+            <!-- Фото и визуальные элементы -->
+            <div class="hero-visual" data-animate="scale">
+                <div class="photo-wrapper">
+                    <!-- Свечение за фото -->
+                    <div class="photo-glow purple-glow" aria-hidden="true"></div>
+                    <div class="photo-glow pink-glow" aria-hidden="true"></div>
+
+                    <!-- Основное фото -->
+                    <img src="images/photo.jpg" alt="Микулик Евгений Андреевич - Frontend Developer" class="hero-photo" width="450" height="550" loading="eager">
+
+                    <!-- Плавающие статистики -->
+                    <div class="floating-stats stat-1" aria-hidden="true">
+                        <span class="stat-num">4+</span>
+                        <span class="stat-text">лет опыта</span>
+                    </div>
+
+                    <div class="floating-stats stat-2" aria-hidden="true">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-text">уверенности</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Индикатор скролла - стрелка вниз -->
+        <div class="scroll-hint" aria-hidden="true">
+            <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Секция обо мне -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-animate="up">
+                <span class="section-tag">Обо мне</span>
+                <h2 class="section-title">Кто я такой</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="about-content">
+                <!-- Текстовая часть -->
+                <div class="about-text" data-animate="left">
+                    <p class="about-lead">
+                        Привет! Я <strong>Микулик Евгений Андреевич</strong>, 21 год, живу в городе Кобрин, Беларусь.
+                        Занимаюсь веб-разработкой и дизайном более <span class="purple-text">4-х лет</span>.
+                    </p>
+
+                    <p class="about-desc">
+                        Моя экспертиза — профессиональная верстка (HTML5, CSS3, адаптив, кроссбраузерность)
+                        и веб-дизайн (Figma).
+                    </p>
+
+                    <p class="about-desc">
+                        За время работы реализовал десятки проектов различной сложности — от лендингов
+                        и корпоративных сайтов до сложных веб-приложений.
+                    </p>
+
+                    <!-- Детали в сетке -->
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Полное имя</span>
+                            <span class="detail-value">Микулик Евгений Андреевич</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Возраст</span>
+                            <span class="detail-value">21 год</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Локация</span>
+                            <span class="detail-value">Кобрин, Беларусь</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Опыт работы</span>
+                            <span class="detail-value">4+ года</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточки качеств -->
+                <div class="about-cards" data-animate="right">
+                    <h3 class="qualities-title">3 моих главных качества</h3>
+
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <img src="icons/speed.svg" alt="" aria-hidden="true">
+                        </div>
+                        <h3>Скорость</h3>
+                        <p>Оптимизированный код и быстрая загрузка</p>
+                    </div>
+
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <img src="icons/target.svg" alt="" aria-hidden="true">
+                        </div>
+                        <h3>Точность</h3>
+                        <p>Pixel-perfect верстка по макетам</p>
+                    </div>
+
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <img src="icons/design.svg" alt="" aria-hidden="true">
+                        </div>
+                        <h3>Дизайн</h3>
+                        <p>Современные UI/UX решения</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция навыков -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header" data-animate="up">
+                <span class="section-tag">Навыки</span>
+                <h2 class="section-title">Что я умею</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <!-- Сетка категорий навыков -->
+            <div class="skills-grid">
+                <!-- Верстка -->
+                <div class="skill-category" data-animate="up">
+                    <h3 class="category-title">Верстка</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML5 / CSS3 <span>95%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Адаптивная верстка <span>98%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 98%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Кроссбраузерность <span>95%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS-анимации <span>90%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Дизайн -->
+                <div class="skill-category" data-animate="up">
+                    <h3 class="category-title">Дизайн</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Figma <span>95%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">UI/UX Design <span>90%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Прототипирование <span>85%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Дизайн-системы <span>88%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 88%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Типы проектов -->
+                <div class="skill-category" data-animate="up">
+                    <h3 class="category-title">Контент</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Landing Pages <span>95%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Корпоративные сайты <span>92%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 92%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Интернет-магазины <span>85%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Визитки <span>98%</span></span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 98%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция услуг -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header" data-animate="up">
+                <span class="section-tag">Услуги</span>
+                <h2 class="section-title">Что я делаю</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <!-- Сетка услуг -->
+            <div class="services-grid">
+                <!-- Основная услуга (широкая) -->
+                <div class="service-card large" data-animate="up">
+                    <div class="service-num">01</div>
+                    <h3>Верстка сайтов с анимациями</h3>
+                    <p>Профессиональная HTML/CSS верстка макетов любой сложности с современными анимациями.
+                       Семантичный код, валидность, кроссбраузерность и pixel-perfect подход.</p>
+                    <div class="service-tags">
+                        <span>HTML5/CSS3</span>
+                        <span>Адаптив</span>
+                        <span>Pixel Perfect</span>
+                        <span>CSS-анимации</span>
+                    </div>
+                </div>
+
+                <!-- Дизайн -->
+                <div class="service-card" data-animate="up">
+                    <div class="service-num">02</div>
+                    <h3>Веб-дизайн</h3>
+                    <p>Создание эстетичных интерфейсов в Figma с продуманной визуальной логикой.
+                       Разработка дизайн-систем и интерактивных прототипов.</p>
+                    <div class="service-tags">
+                        <span>Figma</span>
+                        <span>Интерфейсы</span>
+                    </div>
+                </div>
+
+                <!-- Доработка -->
+                <div class="service-card" data-animate="up">
+                    <div class="service-num">03</div>
+                    <h3>Доработка</h3>
+                    <p>Исправление чужого кода, доработка существующих сайтов,
+                       обновление дизайна, оптимизация скорости загрузки.</p>
+                    <div class="service-tags">
+                        <span>Fix</span>
+                        <span>Update</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция статистики (только 2 пункта) -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid two-items">
+                <div class="stat-box" data-animate="up">
+                    <span class="stat-number gradient-text">4+</span>
+                    <span class="stat-label">Лет опыта</span>
+                </div>
+                <div class="stat-box" data-animate="up">
+                    <span class="stat-number gradient-text">100%</span>
+                    <span class="stat-label">Ответственность</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция контактов -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header" data-animate="up">
+                <span class="section-tag">Контакты</span>
+                <h2 class="section-title">Связаться со мной</h2>
+                <div class="title-line"></div>
+            </div>
+
+            <div class="contact-wrapper" data-animate="up">
+                <h3>Открыт для предложений</h3>
+                <p>Готов обсудить ваш проект. Выберите удобный способ связи — я отвечу в течение часа.</p>
+
+                <a href="tel:+375295028023" class="phone-big" aria-label="Позвонить">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>+375 (29) 502-80-23</span>
+                </a>
+
+                <!-- 3 блока в ОДНУ ГОРИЗОНТАЛЬНУЮ линию -->
+                <div class="social-horizontal">
+                    <a href="https://t.me/username" target="_blank" class="social-btn telegram" aria-label="Написать в Telegram" rel="noopener noreferrer">
+                        <div class="fast-badge" data-tooltip="Быстрее всего отвечаю тут!">
+                            <svg class="tooltip-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                            </svg>
+                        </div>
+                        <div class="icon-box">
+                            <img src="icons/telegram.svg" alt="" aria-hidden="true">
+                        </div>
+                        <span>Telegram</span>
+                    </a>
+
+                    <a href="https://discord.gg/username" target="_blank" class="social-btn discord" aria-label="Discord сервер" rel="noopener noreferrer">
+                        <div class="icon-box">
+                            <img src="icons/discord.svg" alt="" aria-hidden="true">
+                        </div>
+                        <span>Discord</span>
+                    </a>
+
+                    <a href="mailto:evgeny@mikulik.by" class="social-btn email" aria-label="Отправить Email">
+                        <div class="icon-box">
+                            <img src="icons/gmail.svg" alt="" aria-hidden="true">
+                        </div>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">EM.</div>
+                <p class="footer-text">&copy; 2026 Микулик Евгений Андреевич. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключение JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
